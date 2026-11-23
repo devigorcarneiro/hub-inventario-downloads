@@ -1,8 +1,49 @@
 {
- "gerado": "2026-11-16T10:48:45.378Z",
+ "gerado": "2026-11-23T12:14:49.005Z",
  "loja": "https://apps.microsoft.com/detail/9PJJ5DVFFZ61",
  "web": "https://gist.githubusercontent.com/devigorcarneiro/3c0995e65559e945095ee492fea3bea3/raw/HubInventario.user.js",
  "versoes": [
+  {
+   "versao": "0.12.0",
+   "data": "2026-11-23T12:14:10Z",
+   "arquivos": [
+    {
+     "tipo": "exe",
+     "nome": "HubInventario-0.12.0-x64.exe",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.12.0/HubInventario-0.12.0-x64.exe",
+     "bytes": 121160455
+    },
+    {
+     "tipo": "zip",
+     "nome": "HubInventario-0.12.0-x64.zip",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.12.0/HubInventario-0.12.0-x64.zip",
+     "bytes": 153719724
+    }
+   ],
+   "notas": [
+    "Corrigido: a tela voltou a congelar por alguns segundos, principalmente com Faltantes em aduana em dias grandes. A conta do que pede você agora só é refeita quando os dados mudam, e um lote em andamento não faz mais a Caixinha refazer a conta a cada pacote.",
+    "Faltantes de rota saiu do Hub, junto com o que ela tinha guardado no computador.",
+    "O verde voltou ao Farol: na meta, o anel, as barras das zonas e os textos ficam verdes de novo.",
+    "Os sons ficaram bem mais baixos e sutis. Para ajustar, use \"Sons…\" no menu da engrenagem.",
+    "Corrigido: na tela de entrar, a Caixinha, os avisos e partes do Hub apareciam em volta da página de login. Agora nada do Hub aparece até o login terminar, e os avisos esperam por você.",
+    "**Ctrl+K** abre os comandos de qualquer tela: vá para uma ferramenta, atualize o Farol, copie o diagnóstico ou pergunte algo para a Caixinha.",
+    "**Sons**: a Caixinha ganhou voz e os avisos tocam um sino (exceção nova, erro e comemoração têm som próprio). Ajuste no menu da engrenagem, em \"Sons…\": volume, categorias, \"Ouvir\" e \"Mostrar os sons na tela\".",
+    "A cor da Caixinha segue a do Farol: vermelha no crítico (abaixo de 70%), laranja na atenção, azul na meta e, acima de 95%, azul com chama azul e óculos escuros.",
+    "Andes Glass 3.12.",
+    "A **Caixinha** ganhou personalidade: ela muda de cor com a aderência do Farol. Vermelha quando está baixa, amarela quando está quase lá, azul na meta e **pegando fogo** (de óculos escuros) quando está maravilhosa.",
+    "Clique nela e pergunte: \"Como estamos?\", \"Quanto falta?\", \"Me anima\" ou \"Conta uma piada\".",
+    "De vez em quando ela conta os números, quanto falta para a meta, uma frase para animar ou uma piada. Dá para desligar no painel dela (\"Conversar sozinha de vez em quando\").",
+    "Ela comemora quando a cor melhora, sua quando cai, cochila quando ninguém mexe no Hub e fica tonta se você cutucar demais.",
+    "Faltantes em aduana: um pacote que aparecia como Parados logo na primeira leitura às vezes saía da lista sem conferir o histórico. Agora ele é conferido e volta a aparecer quando o status anterior foi o da aduana.",
+    "O Início voltou a ter o \"Bom dia\" com o seu nome e a data.",
+    "A **Caixinha** agora mora no canto inferior direito, em todas as telas: ela fala cada aviso do Hub (com o botão \"Desfazer\" quando houver) e avisa quando algo novo pede você.",
+    "Clique nela para ver o que pede você agora, com atalho, e todos os avisos de hoje.",
+    "Novo Início: o dia numa frase, com a aderência, os pendentes e o que pede você, e as ações mais prováveis logo abaixo.",
+    "Conheça a **Caixinha**: ela chega uma vez por dia, mostra quantas coisas pedem você e leva até elas com um clique.",
+    "Quando o Farol traz dados novos, um facho cruza a faixa amarela e o número da aderência rola até o valor novo.",
+    "Visual atualizado para o Andes Glass 3.9."
+   ]
+  },
   {
    "versao": "0.8.13",
    "data": "2026-11-16T10:48:06Z",
