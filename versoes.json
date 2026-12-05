@@ -1,8 +1,30 @@
 {
- "gerado": "2026-12-05T18:35:49.705Z",
+ "gerado": "2026-12-05T19:16:09.730Z",
  "loja": "https://apps.microsoft.com/detail/9PJJ5DVFFZ61",
  "web": "https://gist.githubusercontent.com/devigorcarneiro/3c0995e65559e945095ee492fea3bea3/raw/HubInventario.user.js",
  "versoes": [
+  {
+   "versao": "0.19.4",
+   "data": "2026-12-05T19:15:30Z",
+   "arquivos": [
+    {
+     "tipo": "exe",
+     "nome": "HubInventario-0.19.4-x64.exe",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.19.4/HubInventario-0.19.4-x64.exe",
+     "bytes": 121273743
+    },
+    {
+     "tipo": "zip",
+     "nome": "HubInventario-0.19.4-x64.zip",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.19.4/HubInventario-0.19.4-x64.zip",
+     "bytes": 153847827
+    }
+   ],
+   "notas": [
+    "Imagem do painel (todas as versões): cartões com borda e fundo cinza de novo, como antes do visual novo, e o texto sem espaços largos entre as palavras.",
+    "Versão Web: **Atualizar agora** abre a instalação já com a versão nova. Logo depois de uma publicação, o Tampermonkey recebia a versão antiga e mostrava \"Reinstalar\" em vez de \"Atualizar\"."
+   ]
+  },
   {
    "versao": "0.19.2",
    "data": "2026-12-05T18:35:12Z",
