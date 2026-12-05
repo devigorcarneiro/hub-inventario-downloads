@@ -1,8 +1,37 @@
 {
- "gerado": "2026-12-05T09:46:35.500Z",
+ "gerado": "2026-12-05T18:35:49.705Z",
  "loja": "https://apps.microsoft.com/detail/9PJJ5DVFFZ61",
  "web": "https://gist.githubusercontent.com/devigorcarneiro/3c0995e65559e945095ee492fea3bea3/raw/HubInventario.user.js",
  "versoes": [
+  {
+   "versao": "0.19.2",
+   "data": "2026-12-05T18:35:12Z",
+   "arquivos": [
+    {
+     "tipo": "exe",
+     "nome": "HubInventario-0.19.2-x64.exe",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.19.2/HubInventario-0.19.2-x64.exe",
+     "bytes": 121273473
+    },
+    {
+     "tipo": "zip",
+     "nome": "HubInventario-0.19.2-x64.zip",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.19.2/HubInventario-0.19.2-x64.zip",
+     "bytes": 153847714
+    }
+   ],
+   "notas": [
+    "Versão Web: **Copiar imagem do painel** volta a sair com o visual do Farol (saía só o texto, sem estilo).",
+    "Versão Web: clicar num pacote abre a página dele numa **aba nova**, sem tirar você do Hub (no aplicativo instalado, a página do Hub era trocada pela do pacote).",
+    "Versão Web: **Receber versões de teste** agora funciona. Na primeira vez abre a instalação do \"Hub de Inventário (Web · teste)\" no Tampermonkey; depois a troca entre teste e estável é só ligar e desligar a opção.",
+    "Bipagem Buffered: a atualização das rotas espera a Separação carregar cada grupo (antes desistia cedo e dizia \"Nenhum grupo tinha lista de rotas\").",
+    "Só entram os grupos de hoje (dia T). Grupos de outros dias, como o AM1 de ontem, ficam de fora.",
+    "Se a lista carregada não for de hoje, o topo da tela avisa em laranja. Quando não der para atualizar, o aviso diz o que a página mostrou, para facilitar o ajuste.",
+    "**Bipagem Buffered (versão de teste): lista de rotas sempre atualizada.** O Hub abre a Separação escondido, baixa a lista de rotas de todos os grupos disponíveis (AM1, PM1, dia anterior…) e junta tudo, sem você precisar clicar em \"Baixar lista de rotas\".",
+    "Atualiza sozinha a cada 30 minutos com o Hub aberto, ao abrir a Bipagem Buffered com a lista velha e pelo botão **Atualizar rotas**. O topo da tela mostra quantas rotas, de quais grupos e a hora da última atualização.",
+    "O arquivo não vai mais para Downloads. Importar um CSV à mão continua funcionando."
+   ]
+  },
   {
    "versao": "0.18.1",
    "data": "2026-12-05T09:45:44Z",
