@@ -1,8 +1,58 @@
 {
- "gerado": "2026-11-23T12:14:49.005Z",
+ "gerado": "2026-12-05T09:46:35.500Z",
  "loja": "https://apps.microsoft.com/detail/9PJJ5DVFFZ61",
  "web": "https://gist.githubusercontent.com/devigorcarneiro/3c0995e65559e945095ee492fea3bea3/raw/HubInventario.user.js",
  "versoes": [
+  {
+   "versao": "0.18.1",
+   "data": "2026-12-05T09:45:44Z",
+   "arquivos": [
+    {
+     "tipo": "exe",
+     "nome": "HubInventario-0.18.1-x64.exe",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.18.1/HubInventario-0.18.1-x64.exe",
+     "bytes": 121269062
+    },
+    {
+     "tipo": "zip",
+     "nome": "HubInventario-0.18.1-x64.zip",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.18.1/HubInventario-0.18.1-x64.zip",
+     "bytes": 153841357
+    }
+   ],
+   "notas": [
+    "Ferramentas da versão de teste não abrem no canal estável, nem por atalho.",
+    "Andes Glass 5.6: textos secundários um pouco mais escuros, para ler melhor em qualquer fundo; menus e listas que abrem para cima quando falta espaço embaixo; avisos que não ficam mais escondidos atrás de janelas abertas.",
+    "As janelas do Hub (Sons, nome, novidades) usam o véu e a sombra do sistema.",
+    "**Início novo, pensado como começo de turno.** Em vez de um catálogo de ferramentas, ele diz em uma frase onde a meta está (\"Faltam 12 pacotes verificados para 80%\" ou \"Meta batida, 9 acima\"), com o ritmo da última hora e quando a meta chega nesse ritmo.",
+    "**Zonas com o que falta:** cada zona mostra a barra com a marca da meta e quantos pacotes faltam. Clicar abre o Farol já nos faltantes daquela zona.",
+    "**Seu próximo passo:** uma lista em ordem do que fazer agora, cada item com um botão: atacar a zona mais longe da meta, corrigir deslocados, cobrar a aduana, acompanhar o lote, olhar os pacotes com observação.",
+    "As ferramentas ficaram numa linha compacta (elas também estão na barra lateral).",
+    "**Visual novo, do Andes Glass 5.1** (alinhado ao Andes X, a nova geração do Andes): fonte Inter, o azul novo do sistema, fundo branco com cartões separados por borda, cantos e cinzas do Andes X.",
+    "O Farol continua com o verde na meta e a imagem do painel no modelo de sempre.",
+    "Coletor virtual: a lista \"Para revisar\" mostra \"Travado\" e não passa mais da largura do cartão.",
+    "Coletor virtual: a conferência de status ficou mais leve (lê só o trecho do status da página do pacote) e cede a vez para a bipagem. Os próximos pacotes da fila passam na frente.",
+    "**Coletor virtual com travas** (versão de teste): ao carregar a lista, o Hub confere o status de cada pacote antes de bipar.",
+    "Pacotes com envio cancelado, para devolver, entregues, com fraude ou aguardando documentação fiscal **não são bipados**: ficam em \"Para revisar\", com o motivo, para copiar e conferir.",
+    "Com algum pacote travado na lista, o Iniciar só libera depois de você marcar \"Revisei e quero bipar só os outros\".",
+    "A conferência roda em paralelo, à frente da bipagem, e não deixa ela mais lenta. Se não der para conferir um pacote, ele também não é bipado.",
+    "Dez recusas seguidas pausam a leitura (costuma ser inventário ou zona errada na tela).",
+    "**Coletor virtual** (só na versão de teste, em Operação): bipa uma lista de pacotes no inventário do envios. O Hub abre a tela do inventário; você escolhe o inventário, deixa em \"Escaneie o código do pacote\" e clica em Iniciar.",
+    "No modo \"Direto no servidor\" o primeiro pacote vai pela tela e os outros vão direto, bem mais rápido. \"Pela tela\" digita cada ID como um leitor.",
+    "Mostra lidos, restantes, já lidos e falhas, o tempo que falta e o contador do inventário. As falhas ficam numa lista para copiar ou refazer, e a fila continua de onde parou se o Hub fechar.",
+    "Alt+L inicia ou pausa; Esc pausa.",
+    "Consultas e Auditoria de baixas: o campo de IDs cresce até o fim da janela e o botão fica colado embaixo, sem o espaço branco sobrando.",
+    "A imagem do painel voltou ao modelo anterior: a folha larga com a aderência, os seis indicadores e os cartões de todas as zonas.",
+    "**Imagem do painel nova**, feita para o WhatsApp no celular: o veredito em palavra (\"Meta batida\", \"Abaixo da meta\", \"Crítico\"), o número grande na cor certa, os três totais, as zonas da melhor para a pior com a marca da meta e a hora em que foi gerada.",
+    "**Lote em andamento** mostra o que acabou de acontecer, pacote por pacote, e ao lado os que têm observação.",
+    "No Início, embaixo da data: o que mudou desde a última vez que você saiu do Hub hoje (\"Desde as 07:35: +312 verificados · −4 IDs faltantes\").",
+    "Sem lote nenhum, o card do Início mostra o que pede você agora, com atalho.",
+    "Consultas e Auditoria de baixas: \"Como funciona\" na primeira vez e uma prévia de exemplo enquanto o histórico está vazio.",
+    "Mais legível no alto contraste do Windows e com \"mais contraste\" ou \"menos transparência\" ligados no sistema.",
+    "Andes Glass 3.16.",
+    "Os olhinhos da Caixinha voltaram a seguir o mouse o tempo todo. A atualização automática do Farol (a cada 30 s) deixava ela \"lendo\", olhando para cima."
+   ]
+  },
   {
    "versao": "0.12.0",
    "data": "2026-11-23T12:14:10Z",

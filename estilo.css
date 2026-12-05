@@ -1,24 +1,24 @@
-/* Página de downloads do Hub. Segue o Andes Glass 3.3 (mesmos tokens de src/ui/vendor/tokens.css):
+/* Página de downloads do Hub. Segue o Andes Glass 5.6 (mesmos valores de src/ui/vendor/tokens.css, base Andes X):
    ações no azul do sistema, um nível de cartão por região, barra que vira vidro ao rolar, movimento pelos tokens.
    O amarelo aparece só como marca: a capa com o nome do produto e a faixa de 4px. */
-@font-face { font-family: Figtree; font-weight: 400; font-display: swap; src: url(fontes/Figtree-400.woff2) format("woff2"); }
-@font-face { font-family: Figtree; font-weight: 500; font-display: swap; src: url(fontes/Figtree-500.woff2) format("woff2"); }
-@font-face { font-family: Figtree; font-weight: 600; font-display: swap; src: url(fontes/Figtree-600.woff2) format("woff2"); }
-@font-face { font-family: Figtree; font-weight: 700; font-display: swap; src: url(fontes/Figtree-700.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url(fontes/Inter-400.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 500; font-display: swap; src: url(fontes/Inter-500.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; font-display: swap; src: url(fontes/Inter-600.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; font-display: swap; src: url(fontes/Inter-700.woff2) format("woff2"); }
 :root {
-  --ground: #ededed; --surface: #fff; --fill: rgba(0, 0, 0, .07); --fill-secondary: rgba(0, 0, 0, .04); --separator: rgba(0, 0, 0, .1);
-  --ink: rgba(0, 0, 0, .9); --ink-secondary: rgba(0, 0, 0, .6); --ink-tertiary: rgba(0, 0, 0, .5);
-  --accent: #3483fa; --accent-strong: #2968c8; --accent-strong-hover: #1f4e96; --on-accent: #fff; --accent-tint: #e3edfe;
-  --brand-yellow: #ffe600; --brand-navy: #2d3277; --caution-text: #b54700; --caution-tint: #fff0e6;
+  --ground: #f4f5f9; --surface: #fff; --fill: rgba(40, 40, 52, .07); --fill-secondary: rgba(40, 40, 52, .04); --separator: #d0d4e6;
+  --ink: #282834; --ink-secondary: #595a7c; --ink-tertiary: #8788ab;
+  --accent: #434ce4; --accent-strong: #434ce4; --accent-strong-hover: #353ac5; --on-accent: #fff; --accent-tint: #e9f1ff;
+  --brand-yellow: #ffe600; --brand-navy: #2d3277; --caution-text: #942700; --caution-tint: #ffedc7;
   --glass-fill: rgba(255, 255, 255, .78); --glass-stroke: rgba(255, 255, 255, .8); --blur-glass: 12px;
-  --radius-xs: 4px; --radius-sm: 6px; --radius-md: 8px; --radius-lg: 14px; --radius-xl: 18px; --radius-pill: 999px;
-  --shadow-outline: 0 0 0 1px rgba(0, 0, 0, .07), 0 1px 2px rgba(0, 0, 0, .05);
-  --shadow-hover: 0 0 0 1px rgba(0, 0, 0, .07), 0 4px 12px rgba(0, 0, 0, .08);
-  --shadow-elevated: 0 0 0 1px rgba(0, 0, 0, .07), 0 8px 28px rgba(0, 0, 0, .12);
-  --duration-fast: 150ms; --duration-base: 250ms; --duration-slow: 400ms; --duration-data: 600ms;
-  --easing-standard: cubic-bezier(.2, .8, .2, 1); --easing-enter: cubic-bezier(0, 0, .2, 1);
-  --font-sans: "Proxima Nova", Figtree, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-numeric: "Proxima Nova", Figtree, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius-xs: 4px; --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px; --radius-xl: 20px; --radius-pill: 999px;
+  --shadow-outline: 0 0 0 1px #d0d4e6;
+  --shadow-hover: 0 0 0 1px #d0d4e6, 0 2px 4px rgba(40, 40, 52, .1);
+  --shadow-elevated: 0 0 0 1px #d0d4e6, 0 8px 12px rgba(40, 40, 52, .1);
+  --duration-fast: 150ms; --duration-base: 250ms; --duration-slow: 350ms; --duration-data: 500ms;
+  --easing-standard: cubic-bezier(.2, 0, .38, .9); --easing-enter: cubic-bezier(0, 0, .2, 1);
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-numeric: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   interpolate-size: allow-keywords;
   color-scheme: light;
 }
