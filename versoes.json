@@ -1,8 +1,29 @@
 {
- "gerado": "2026-12-05T19:16:09.730Z",
+ "gerado": "2026-12-07T18:06:58.384Z",
  "loja": "https://apps.microsoft.com/detail/9PJJ5DVFFZ61",
  "web": "https://gist.githubusercontent.com/devigorcarneiro/3c0995e65559e945095ee492fea3bea3/raw/HubInventario.user.js",
  "versoes": [
+  {
+   "versao": "0.19.5",
+   "data": "2026-12-07T18:06:10Z",
+   "arquivos": [
+    {
+     "tipo": "exe",
+     "nome": "HubInventario-0.19.5-x64.exe",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.19.5/HubInventario-0.19.5-x64.exe",
+     "bytes": 121273829
+    },
+    {
+     "tipo": "zip",
+     "nome": "HubInventario-0.19.5-x64.zip",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.19.5/HubInventario-0.19.5-x64.zip",
+     "bytes": 153847917
+    }
+   ],
+   "notas": [
+    "Faltantes em aduana: o status **Entregue - Place** conta como resolvido (sai da cobrança, da planilha e do ranking), igual ao Entregue."
+   ]
+  },
   {
    "versao": "0.19.4",
    "data": "2026-12-05T19:15:30Z",
