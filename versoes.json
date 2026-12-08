@@ -1,8 +1,33 @@
 {
- "gerado": "2026-12-07T18:06:58.384Z",
+ "gerado": "2026-12-08T16:36:25.243Z",
  "loja": "https://apps.microsoft.com/detail/9PJJ5DVFFZ61",
  "web": "https://gist.githubusercontent.com/devigorcarneiro/3c0995e65559e945095ee492fea3bea3/raw/HubInventario.user.js",
  "versoes": [
+  {
+   "versao": "0.19.6",
+   "data": "2026-12-08T16:35:45Z",
+   "arquivos": [
+    {
+     "tipo": "exe",
+     "nome": "HubInventario-0.19.6-x64.exe",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.19.6/HubInventario-0.19.6-x64.exe",
+     "bytes": 121274214
+    },
+    {
+     "tipo": "zip",
+     "nome": "HubInventario-0.19.6-x64.zip",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.19.6/HubInventario-0.19.6-x64.zip",
+     "bytes": 153848350
+    }
+   ],
+   "notas": [
+    "Versão Web: a fonte do Hub (Inter) volta a aparecer. A página do envios bloqueava a fonte, e a Web usava a fonte do sistema, com letras e espaços diferentes do app.",
+    "Imagem do painel na Web: igual à do app, com o \"de N\" pequeno nos indicadores e sem espaços largos entre as palavras.",
+    "Versão Web: a saudação usa o seu nome do login, como no app.",
+    "A Caixinha não repete o mesmo aviso (\"3 zonas abaixo de 80%\") em menos de 15 minutos.",
+    "Copiar diagnóstico também mostra o que a página do envios bloqueou."
+   ]
+  },
   {
    "versao": "0.19.5",
    "data": "2026-12-07T18:06:10Z",
