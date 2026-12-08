@@ -1,8 +1,32 @@
 {
- "gerado": "2026-12-08T16:59:15.122Z",
+ "gerado": "2026-12-08T17:55:35.103Z",
  "loja": "https://apps.microsoft.com/detail/9PJJ5DVFFZ61",
  "web": "https://gist.githubusercontent.com/devigorcarneiro/3c0995e65559e945095ee492fea3bea3/raw/HubInventario.user.js",
  "versoes": [
+  {
+   "versao": "0.19.8",
+   "data": "2026-12-08T17:54:56Z",
+   "arquivos": [
+    {
+     "tipo": "exe",
+     "nome": "HubInventario-0.19.8-x64.exe",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.19.8/HubInventario-0.19.8-x64.exe",
+     "bytes": 121274151
+    },
+    {
+     "tipo": "zip",
+     "nome": "HubInventario-0.19.8-x64.zip",
+     "url": "https://github.com/devigorcarneiro/hub-inventario-downloads/releases/download/v0.19.8/HubInventario-0.19.8-x64.zip",
+     "bytes": 153848299
+    }
+   ],
+   "notas": [
+    "Os avisos ficam só dentro do Hub, com a Caixinha: o Hub não manda mais notificações para o canto da tela do Windows.",
+    "Versão Web instalada como aplicativo: **Atualizar agora** e a instalação da versão de teste abrem a página do Tampermonkey numa janela por cima do Hub. Antes ela abria escondida atrás, numa janela do Edge.",
+    "Versão Web: se a versão de teste estiver escolhida mas o script de teste não estiver instalado ou estiver desligado no Tampermonkey, o Hub avisa e oferece instalar, em vez de voltar calado para a estável.",
+    "Versão Web: enquanto o Hub abre, aparece \"Abrindo o Hub de Inventário…\" em vez da página do envios."
+   ]
+  },
   {
    "versao": "0.19.7",
    "data": "2026-12-08T16:58:40Z",
